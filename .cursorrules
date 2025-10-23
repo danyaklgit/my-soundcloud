@@ -1,0 +1,43 @@
+# SoundCloud Playlist Manager - Cursor Rules
+
+## Project Overview
+This is a Next.js 14 application that helps users organize their SoundCloud liked tracks into smart playlists with a gamified Tinder-style interface.
+
+## Tech Stack
+- Next.js 14 (App Router)
+- TypeScript
+- Tailwind CSS
+- Framer Motion for animations
+- @dnd-kit for drag and drop
+- iron-session for session management
+- SoundCloud OAuth 2.1 with PKCE
+
+## Code Style
+- Use TypeScript for all files
+- Use functional components with hooks
+- Prefer `const` over `let`
+- Use async/await over promises
+- Always handle errors with try/catch
+- Use Tailwind CSS for styling (no CSS modules)
+
+## File Organization
+- API routes in `/app/api`
+- Components in `/components`
+- Utilities in `/lib`
+- Pages in `/app`
+
+## Key Patterns
+- All session management goes through `/lib/auth.ts`
+- All SoundCloud API calls go through `/lib/soundcloud.ts`
+- Use iron-session for encrypted cookies
+- Always check authentication on protected pages
+- Use Framer Motion for animations
+- Use @dnd-kit for drag and drop
+
+## Environment Variables
+Required:
+- SOUNDCLOUD_CLIENT_ID
+- SOUNDCLOUD_CLIENT_SECRET
+- SESSION_SECRET (32+ characters)
+- NEXTAUTH_URL
+
